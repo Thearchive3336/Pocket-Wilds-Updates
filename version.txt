@@ -1,8 +1,8 @@
 pocket wilds update
-version 3.6.4
-file pocket_wilds_3.6.4.bin
-size 7848016
-sha256 e0e7cfb4483de77997c4eb34ddeea64c362e721aa0810bde3e97d5be89b35c1a
+version 3.6.7
 layout 1
-news Your first update over Wi-Fi!
-signature MEYCIQDDwfnbdNcFCgF2Oz8q7a6+tvR/iTgpEXMWOs/Eh51KUQIhAMT4s8vIvVQG1FeqLnEaE8oZER7y2Hbd/JHC/sjgeeLV
+file pocket_wilds_3.6.7.bin
+size 7849568
+sha256 b10d6dbc17c03f28bb8eef0588ae838cf8134d69909480f85f263182801837f1
+news Frames follow the round corners. Updates is in Settings too
+signature MEUCIFtLLBx/bQMx+m4IU7f4lCvYV02mt6IIHNy99joTSLKBAiEAjMRQj43bftj3N9NG76GdbA61+yGMjlnkzMC/IhkRq2g=
